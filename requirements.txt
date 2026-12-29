@@ -1,0 +1,11 @@
+# Python 3.13 was used for testing.
+# CPU-only machine? Install the much smaller torch build first:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+streamlit==1.69.0
+pymupdf==2.3
+faiss-cpu==1.16.1
+sentence-transformers==6.3.0
+numpy==2.6.0
+openai==3.76.1
+edge-tts==7.4.3
+python-dotenv==1.2.5
